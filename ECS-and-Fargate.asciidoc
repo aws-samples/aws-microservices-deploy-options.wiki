@@ -12,4 +12,5 @@
 ** Show service scaling
 * Use ECS CLI to deploy to cluster using Docker Compose
 ** Up, down, ps, scale
+** Can it work with both EC2 and Fargate mode?
 * How to convert ECS taskdef to Fargate?
