@@ -3,8 +3,13 @@
 ** Console
 ** AWS CLI
 ** CloudFormation
-* Create task definition for `webapp`, `greeting` and `name`
 ** IAM roles, task execution role, service linked role (do we need this before the cluster creation). Where are they specified?
+* Create task definition for `webapp`, `greeting` and `name` - one for EC2 and another for Fargate mode
+** Show diff
 ** Security groups are application specific
-* Deploy the task def as Fargate and EC2 mode using AWS CLI - create two task defs, show diff
+* Deploy the task defs (`run-task`) for the two modes
+* Deploy the service (`create-service`)
+** Show service scaling
+* Use ECS CLI to deploy to cluster using Docker Compose
+** Up, down, ps, scale
 * How to convert ECS taskdef to Fargate?
