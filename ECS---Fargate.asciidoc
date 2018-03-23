@@ -1,0 +1,10 @@
+* Combine Fargate and ECS sections into one
+* ECS cluster can be created using the following options:
+** Console
+** AWS CLI
+** CloudFormation
+* Create task definition for `webapp`, `greeting` and `name`
+** IAM roles, task execution role, service linked role (do we need this before the cluster creation). Where are they specified?
+** Security groups are application specific
+* Deploy the task def as Fargate and EC2 mode using AWS CLI - create two task defs, show diff
+* How to convert ECS taskdef to Fargate?
