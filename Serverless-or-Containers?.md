@@ -8,7 +8,7 @@
 * Language choices
 * Visual orchestration using AWS Step
 
-Cont## ainers
+## Containers
 
 * Managed or Unmanaged
 * Long-lived
